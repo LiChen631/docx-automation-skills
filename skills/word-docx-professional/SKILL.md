@@ -2,7 +2,7 @@
 name: word-docx-professional
 description: >-
   Use whenever a .docx/.dotx must be read, analysed, edited, created, formatted or audited
-  (academic papers, school assignments, Chinese official documents 公文, batch processing).
+  (reports, official documents 公文, batch processing).
   Drives the local docxengine MCP (pure OOXML, no Word needed) and the office-word MCP
   (native Microsoft Word COM). Covers anchor-addressed surgical edits, tables, headers/footers,
   page numbers, TOC, comments, tracked changes, Chinese/Latin mixed typography, layout audit,
